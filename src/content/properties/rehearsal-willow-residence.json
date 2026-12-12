@@ -1,0 +1,13 @@
+{
+  "id": "rehearsal-willow-residence",
+  "publicationStatus": "draft",
+  "title": "Synthetic Willow Residence",
+  "location": "Imaginary Willow District",
+  "monthlyRentState": "known",
+  "monthlyRent": 1850,
+  "bedroomsState": "known",
+  "bedrooms": 2,
+  "bathroomsState": "known",
+  "bathrooms": 1.5,
+  "description": "A fictional two-bedroom residence created exclusively for the CMS demonstration. No actual property is associated with this listing."
+}
