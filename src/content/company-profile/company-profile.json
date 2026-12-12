@@ -1,0 +1,65 @@
+{
+  "id": "company-profile",
+  "publicationStatus": "published",
+  "name": "Synthetic Aster House Company",
+  "logo": {
+    "src": "src/assets/uploads/rehearsal-logo.png",
+    "alt": "Two white discs inside a blue geometric emblem",
+    "credit": "Synthetic rehearsal artwork",
+    "rights": {
+      "authorization": "synthetic",
+      "reference": "R1 geometric fixture generated locally for this rehearsal."
+    }
+  },
+  "about": {
+    "seo": {
+      "title": "About the Synthetic Aster House Company",
+      "description": "Fictional company profile for a CMS demonstration."
+    },
+    "intro": {
+      "eyebrow": "Synthetic company",
+      "title": "Meet the imaginary Aster House team",
+      "description": "This sample profile represents a fictional organization."
+    },
+    "overview": {
+      "eyebrow": "Rehearsal profile",
+      "heading": "How the sample company works",
+      "paragraph1": "The fictional team uses these fields to demonstrate profile editing.",
+      "paragraph2": "Every record and piece of artwork in this rehearsal is synthetic."
+    },
+    "resources": {
+      "heading": "Explore the fictional records",
+      "properties": {
+        "title": "Imaginary listings",
+        "description": "See the demonstration properties.",
+        "ctaLabel": "View sample listings"
+      },
+      "neighborhoods": {
+        "title": "Imaginary districts",
+        "description": "Read the fictional walking guide.",
+        "ctaLabel": "View sample guides"
+      },
+      "marketInsights": {
+        "title": "Imaginary budgets",
+        "description": "Read the fictional rent example.",
+        "ctaLabel": "View sample insights"
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "hero": {
+        "eyebrow": "Synthetic rehearsal site"
+      }
+    },
+    "properties": {
+      "listing": {
+        "heading": "Synthetic published listings"
+      }
+    }
+  },
+  "footer": {
+    "summary": "This fictional company site is used for the Pages CMS rehearsal.",
+    "region": "Imaginary Aster District"
+  }
+}

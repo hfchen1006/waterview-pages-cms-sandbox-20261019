@@ -1,0 +1,84 @@
+{
+  "id": "contact-information",
+  "publicationStatus": "published",
+  "publicDetails": {
+    "email": "rehearsal@example.invalid",
+    "phone": "+1 (202) 555-0148",
+    "officeDetails": "Fictional office at Kite Court",
+    "hours": "Imaginary hours for demonstration only"
+  },
+  "page": {
+    "seo": {
+      "title": "Synthetic Contact Information",
+      "description": "Demonstration contact fields for a fictional company."
+    },
+    "intro": {
+      "eyebrow": "Synthetic contacts",
+      "title": "Contact the fictional team",
+      "description": "The contact values shown here are reserved examples."
+    },
+    "notice": {
+      "eyebrow": "Rehearsal only",
+      "heading": "Fictional contact information",
+      "description": "This local demonstration does not handle inquiries."
+    },
+    "labels": {
+      "email": "Example email",
+      "phone": "Example telephone",
+      "officeDetailsAndHours": "Fictional office hours"
+    },
+    "unavailableText": "No example value supplied.",
+    "inquiry": {
+      "eyebrow": "Fictional planning",
+      "heading": "Prepare for a sample inquiry",
+      "description": "Use these fictional prompts during the demonstration.",
+      "checklist": {
+        "propertyOrArea": "Select an imaginary property.",
+        "moveInTiming": "Choose a fictional date.",
+        "homeNeeds": "Describe a fictional household.",
+        "availabilityOrTour": "Pick an imaginary tour slot."
+      },
+      "ctaLabel": "Browse the synthetic properties"
+    }
+  },
+  "formspree": {
+    "enabled": false
+  },
+  "faq": {
+    "publicationStatus": "published",
+    "seo": {
+      "title": "Synthetic FAQ",
+      "description": "Questions about the fictional demonstration records."
+    },
+    "intro": {
+      "eyebrow": "Rehearsal questions",
+      "title": "Synthetic FAQ",
+      "description": "Examples used to exercise the FAQ editor."
+    },
+    "items": [
+      {
+        "category": "properties",
+        "question": "Can I rent the imaginary courtyard?",
+        "answer": "The courtyard is fictional and exists only in this rehearsal."
+      }
+    ]
+  },
+  "privacy": {
+    "publicationStatus": "published",
+    "seo": {
+      "title": "Synthetic Privacy Policy",
+      "description": "Example privacy wording for the CMS rehearsal."
+    },
+    "intro": {
+      "title": "Synthetic Privacy Policy",
+      "description": "Fictional example text for the Privacy Policy editor."
+    },
+    "updatedAt": "2026-12-01",
+    "informationCollected": "This synthetic rehearsal uses fictional records.",
+    "purposes": "Sample records demonstrate editor fields and build behavior.",
+    "thirdPartyServices": "This fictional privacy example describes no live service configuration.",
+    "retention": "This sample text describes no live retention policy.",
+    "cookiesAndTechnology": "This section is an example for the Privacy Policy editor.",
+    "choicesAndContact": "Use the reserved example contact information during rehearsal."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "rehearsal-comet-courtyard",
+  "publicationStatus": "published",
+  "title": "Synthetic Comet Courtyard",
+  "location": "Imaginary Aster District",
+  "monthlyRent": 1430,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "squareFeet": 570,
+  "availability": "coming-soon",
+  "description": "Fictional demonstration listing. There is no unit or tenancy associated with this record.",
+  "imagesState": "provided",
+  "images": [
+    {
+      "src": "src/assets/uploads/rehearsal-courtyard.png",
+      "alt": "Coral arches over a blue geometric courtyard",
+      "credit": "Synthetic rehearsal artwork",
+      "rights": {
+        "authorization": "synthetic",
+        "reference": "R1 geometric fixture generated locally for this rehearsal."
+      }
+    }
+  ]
+}
